@@ -73,10 +73,16 @@
 ## 📊 GitHub Stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=msj-0709&show_icons=true&include_all_commits=true&theme=default)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=msj-0709&show_icons=true&include_all_commits=true&theme=default" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msj-0709&layout=compact&theme=default" />
 
-<!-- 이번 달(최근 30일) 활동 -->
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=msj-0709&days=30&theme=minimal)
+<br/>
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=msj-0709&theme=default" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=msj-0709&days=30&theme=minimal" />
 
 </div>
 
