@@ -7,7 +7,7 @@
 ## 👀 About Me
 #### 🙋 I'm an **ITSM Developer & Backend Engineer** from South Korea.
 #### 🔥 I'm a developer who **prioritizes service reliability**.
-- 🏦 Working on **banking ITSM / 대면녹취(face-to-face recording) operations** — SC제일은행, KB국민은행, KDB생명
+- 🏦 Working on **banking ITSM / 대면녹취(face-to-face recording) operations** — SC제일은행, KB국민은행, KDB생명, 창업진흥원
 - 🛠️ Diagnosed **JVM crashes (hs_err)**, fixed **concurrency bugs**, and modernized legacy systems (**JDK 8 → 21**, Spring 3 → 6)
 - 🌱 Currently studying **AI·SW / Data Science (M.S. @ Sogang University)**
 
