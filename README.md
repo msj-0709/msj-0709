@@ -50,6 +50,7 @@
 ![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=flat&logo=apachetomcat&logoColor=black)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat&logo=apache&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
 
 ### 🔧 Version Control
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -72,8 +73,10 @@
 ## 📊 GitHub Stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=msj-0709&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=msj-0709&layout=compact&theme=default)
+![Stats](https://github-readme-stats.vercel.app/api?username=msj-0709&show_icons=true&include_all_commits=true&theme=default)
+
+<!-- 이번 달(최근 30일) 활동 -->
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=msj-0709&days=30&theme=minimal)
 
 </div>
 
