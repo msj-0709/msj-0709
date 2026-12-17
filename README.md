@@ -82,7 +82,6 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=msj-0709&days=30&theme=minimal" />
 
 </div>
 
